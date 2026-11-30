@@ -41,7 +41,7 @@ interface Video {
   race?: { name?: string | null; raceNumber?: number | null } | null;
 }
 
-/** The headings AGN publishes, offered so an organizer starts from a shape. */
+/** The standard headings, offered so an organizer starts from a shape. */
 const STARTER_SECTIONS = [
   "Perch Fees",
   "Entry Fees",
@@ -251,7 +251,7 @@ export default function EventRules() {
             {sections.length === 0 ? (
               <Empty>
                 {mayManage
-                  ? "No sections yet. Add one — the form offers the headings AGN uses."
+                  ? "No sections yet. Add one — the form offers the standard headings."
                   : "No rules have been written for this season."}
               </Empty>
             ) : (

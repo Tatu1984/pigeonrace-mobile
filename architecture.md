@@ -1,4 +1,4 @@
-# AGN Mobile - Architecture
+# PigeonRace Mobile - Architecture
 
 ## Stack
 
@@ -15,7 +15,7 @@
 ## Directory Structure
 
 ```
-agn-mobile/
+pigeonrace-mobile/
 ├── app/                    # Expo Router file-based routes
 │   ├── _layout.tsx         # Root layout + provider stack
 │   ├── index.tsx           # Auth gate (session check → redirect)

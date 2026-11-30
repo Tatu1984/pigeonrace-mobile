@@ -1,3 +1,4 @@
+import { brand } from "@/brand";
 import React, { useMemo, useState } from "react";
 import { Text, View } from "react-native";
 import { Empty, Screen, SearchBar, SectionTitle } from "@/components/admin/ui";
@@ -35,7 +36,7 @@ export default function AdminHelp() {
   return (
     <Screen
       title="Help & Feature Guide"
-      subtitle="A quick tour of what each part of Pigeon Pulse does."
+      subtitle={`A quick tour of what each part of ${brand.name} does.`}
       header={<SearchBar value={query} onChange={setQuery} placeholder="Search the guide" />}
     >
       {main.length === 0 && inEvent.length === 0 ? (

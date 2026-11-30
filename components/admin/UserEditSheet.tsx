@@ -432,7 +432,7 @@ export function UserEditSheet({
         label="Loft name"
         value={form.loftName}
         onChange={set("loftName")}
-        placeholder="Smith Loft, AGN-42"
+        placeholder="Smith Loft, Loft-42"
         hint="Printed on basket labels and race sheets."
       />
       <Field

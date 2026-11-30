@@ -1,7 +1,7 @@
 # Mobile ERP parity — what still has to be done by hand
 
 **Written:** 13 Oct 2026
-**Mobile branch:** `mobile-erp-parity` (repo `infps/agn-mobile`)
+**Mobile branch:** `mobile-erp-parity` (repo `infps/pigeonrace-mobile`)
 **Portal branch:** `feat/big-tasks` (repo `infps/pigeon_pulse`)
 
 The mobile app now has a screen for every section of the portal, gated by the
@@ -42,9 +42,9 @@ no Android SDK, cannot build iOS, and is not logged in to EAS.
 | APNs key | set up through EAS credentials | No push notifications on iOS. |
 | `PAYPAL_*` on the portal deployment | portal environment | Every online payment path fails. |
 | `WINDY_POINT_KEY` on the portal deployment | portal environment | "Wind on route" shows the server's error. |
-| `EXPO_PUBLIC_API_URL` | `eas.json` build profiles (currently `https://pigeon-pulse.vercel.app/api`) | Change it if the production portal lives elsewhere. |
+| `EXPO_PUBLIC_API_URL` | `eas.json` build profiles (currently `https://pigeonrace.infinititechpartners.com/api`) | Change it if the production portal lives elsewhere. |
 
-App identity is still the placeholder: name `agn`, bundle id `com.mobile.agn`.
+App identity: name `PigeonRace`, bundle id `com.infinititech.pigeonrace`. TODO: run `eas init` under the new EAS owner to set `owner` + `extra.eas.projectId` in app.json (removed, not invented).
 Decide the store name and ids before the first store submission — the bundle id
 cannot be changed afterwards.
 

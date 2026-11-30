@@ -1,3 +1,4 @@
+import { brand } from "@/brand";
 /* eslint-disable react/no-unescaped-entities */
 import { useAuth } from "@/context";
 import { Ionicons } from "@expo/vector-icons";
@@ -67,7 +68,7 @@ const Login = () => {
     <View className="flex-1 bg-white px-6 py-10">
       <View className="mt-16">
         <Text className="text-4xl font-bold text-cyan-600 text-center">
-          Welcome Pigeon pulse
+          Welcome to {brand.name}
         </Text>
         <Text className="text-base mt-4 text-center">
           Welcome back you've been missed!

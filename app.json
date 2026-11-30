@@ -1,15 +1,15 @@
 {
   "expo": {
-    "name": "Pigeon Pulse",
-    "slug": "pigeon-pulse",
+    "name": "PigeonRace",
+    "slug": "pigeonrace",
     "version": "1.0.0",
     "orientation": "default",
     "icon": "./assets/images/icon.png",
-    "scheme": "agn",
+    "scheme": "pigeonrace",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.pigeonpulse.app",
+      "bundleIdentifier": "com.infinititech.pigeonrace",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       },
@@ -23,7 +23,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.pigeonpulse.app",
+      "package": "com.infinititech.pigeonrace",
       "config": {
         "googleMaps": {
           "apiKey": ""
@@ -84,11 +84,7 @@
         "asyncRoutes": {
           "web": true
         }
-      },
-      "eas": {
-        "projectId": "2021f74e-0173-4bb7-ae15-b47a9120a729"
       }
-    },
-    "owner": "infps"
+    }
   }
 }

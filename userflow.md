@@ -1,4 +1,4 @@
-# AGN Mobile - User Flows
+# PigeonRace Mobile - User Flows
 
 ## 1. Authentication
 

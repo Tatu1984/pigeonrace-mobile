@@ -1,3 +1,4 @@
+import { brand } from "@/brand";
 // app/signup.tsx
 import { useAuth } from "@/context/AuthContext";
 import { Ionicons } from "@expo/vector-icons";
@@ -110,7 +111,7 @@ const Signup = () => {
     <View className="flex-1 bg-white px-6 py-10">
       <View className="mt-16">
         <Text className="text-3xl font-bold text-cyan-600">
-          Welcome Pigeon pulse
+          Welcome to {brand.name}
         </Text>
         <Text className="text-base mt-4 text-center">
           Create an account so you can explore all the existing jobs

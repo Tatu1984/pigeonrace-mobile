@@ -1,3 +1,4 @@
+import { brand } from "@/brand";
 import Header from "@/components/header";
 import api from "@/service/api.service";
 import SecureStorageService from "@/service/secureStorage.service";
@@ -33,7 +34,7 @@ const showBackgroundLocationDisclosure = (): Promise<boolean> =>
   new Promise((resolve) => {
     Alert.alert(
       "Share the truck's location",
-      "Pigeon Pulse collects location data to share the transport truck's live position " +
+      brand.name + " collects location data to share the transport truck's live position " +
         "with race organisers and breeders, and to record the release point, even when the " +
         "app is closed or not in use.\n\n" +
         "Location is only collected while transport tracking is on for this race. A " +

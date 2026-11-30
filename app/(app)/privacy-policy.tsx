@@ -1,3 +1,4 @@
+import { brand } from "@/brand";
 import Header from "@/components/header";
 import { Ionicons } from "@expo/vector-icons";
 import * as WebBrowser from "expo-web-browser";
@@ -10,7 +11,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
  * Store listings link to — so there is one text to keep current, not two.
  */
 const SITE = "https://pigeon-pulse.vercel.app";
-const CONTACT_EMAIL = "jdsuperfarm@gmail.com";
+const CONTACT_EMAIL = brand.supportEmail;
 
 const LinkRow = ({ label, path }: { label: string; path: string }) => (
   <Pressable
@@ -28,7 +29,7 @@ const PrivacyPolicy = () => {
       <Header title="Privacy Policy" />
       <ScrollView contentContainerStyle={{ padding: 16 }}>
         <Text className="text-base leading-6 text-slate-700">
-          Pigeon Pulse collects the details you give us — your account, profile, birds, entries,
+          {brand.name} collects the details you give us — your account, profile, birds, entries,
           payments and bets — to run events, publish race results and process payments through
           PayPal. Race staff who track a transport share their device location while tracking is
           on. We do not sell your data.

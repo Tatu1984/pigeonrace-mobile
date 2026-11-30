@@ -1,3 +1,4 @@
+import { brand } from "@/brand";
 import React from "react";
 import { ActivityIndicator, Pressable, ScrollView, Text, View } from "react-native";
 import { Redirect, Stack, useGlobalSearchParams, usePathname, useRouter } from "expo-router";
@@ -179,7 +180,7 @@ export default function AdminLayout() {
             style={{ width: 232, paddingHorizontal: 12, paddingTop: gutter }}
           >
             <View className="px-3 pb-4">
-              <Text className="text-lg font-bold text-slate-900">Pigeon Pulse</Text>
+              <Text className="text-lg font-bold text-slate-900">{brand.name}</Text>
               <Text className="text-xs text-slate-500">Race operations</Text>
             </View>
 

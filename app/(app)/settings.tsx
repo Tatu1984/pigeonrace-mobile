@@ -1,3 +1,4 @@
+import { brand } from "@/brand";
 import { useDisplaySettings } from "@/components/admin/displaySettings";
 import { useAuth } from "@/context";
 import { Ionicons } from "@expo/vector-icons";
@@ -75,7 +76,7 @@ export default function Settings() {
 
   const handleShare = async () => {
     try {
-      await Share.share({ message: "Check out AGN Pigeon Racing!\nhttps://play.google.com/store/apps/details?id=com.mobile.agn" });
+      await Share.share({ message: `Check out ${brand.name}!\nhttps://${brand.domain}` });
     } catch {}
   };
 

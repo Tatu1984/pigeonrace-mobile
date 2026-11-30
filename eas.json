@@ -21,14 +21,14 @@
       },
       "env": {
         "EXPO_PUBLIC_NODE_ENV": "production",
-        "EXPO_PUBLIC_API_URL": "https://app.pigeonpulse.com/api"
+        "EXPO_PUBLIC_API_URL": "https://pigeonrace.infinititechpartners.com/api"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
         "EXPO_PUBLIC_NODE_ENV": "production",
-        "EXPO_PUBLIC_API_URL": "https://app.pigeonpulse.com/api",
+        "EXPO_PUBLIC_API_URL": "https://pigeonrace.infinititechpartners.com/api",
         "EXPO_PUBLIC_HIDE_BETTING": "1"
       }
     },
@@ -36,7 +36,7 @@
       "extends": "preview",
       "env": {
         "EXPO_PUBLIC_NODE_ENV": "production",
-        "EXPO_PUBLIC_API_URL": "https://app.pigeonpulse.com/api"
+        "EXPO_PUBLIC_API_URL": "https://pigeonrace.infinititechpartners.com/api"
       }
     }
   },

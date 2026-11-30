@@ -1,4 +1,4 @@
-# Testing — agn-mobile
+# Testing — pigeonrace-mobile
 
 How to check a change before it ships. The API side (and the server
 benchmarks) is covered in `pigeon_pulse/docs/testing.md`.
@@ -9,7 +9,7 @@ benchmarks) is covered in `pigeon_pulse/docs/testing.md`.
 bun install            # or npm install
 npx tsc --noEmit -p .  # baseline: 5 known errors, must not grow
 npx expo lint          # or: npx eslint <changed files> — don't add new problems
-npx expo export --platform android --output-dir /tmp/agn-export   # bundles = no import/syntax breakage
+npx expo export --platform android --output-dir /tmp/pigeonrace-export   # bundles = no import/syntax breakage
 ```
 
 The 5 known TypeScript errors (pre-existing, not caused by recent work):
@@ -25,7 +25,7 @@ Compare counts, not output: `npx tsc --noEmit -p . | grep -c "error TS"`.
 | How you run it | API |
 |---|---|
 | `npx expo start` with `.env` (`EXPO_PUBLIC_NODE_ENV` unset) | `EXPO_PUBLIC_API_URL` from `.env`, e.g. your local `next dev` on the LAN IP |
-| EAS `preview` / `production` builds | `https://pigeonpulse.com/api` (eas.json) |
+| EAS `preview` / `production` builds | `https://pigeonrace.infinititechpartners.com/api` (eas.json) |
 | EAS `aws` profile | `http://52.35.79.242/api` (plain HTTP — testing only) |
 
 For local API work, run the web app (`pigeon_pulse`, see its testing doc
@@ -59,6 +59,6 @@ the Network tab open. For performance-related changes, check:
 ## 4. Before a store build
 
 - `tsc` count unchanged, lint no new problems, `expo export` succeeds.
-- Smoke test on one Android and one iOS device against `pigeonpulse.com`:
+- Smoke test on one Android and one iOS device against `pigeonrace.infinititechpartners.com`:
   sign in, birds, register in event, live race, calcutta, sign out.
 - See `docs/MANUAL-STEPS.md` for release steps that are still manual.
