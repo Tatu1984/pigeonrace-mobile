@@ -3,7 +3,7 @@ export const brand = {
   name: 'PigeonRace',
   domain: 'pigeonrace.infinititechpartners.com',
   apiUrl: process.env.EXPO_PUBLIC_API_URL || 'https://pigeonrace.infinititechpartners.com/api',
-  // TODO: confirm real support mailbox
-  supportEmail: 'support@infinititechpartners.com',
+  // blank until set per client
+  supportEmail: '',
   legalEntity: 'Infinititech Partners',
 };

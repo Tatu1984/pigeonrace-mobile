@@ -42,9 +42,11 @@ const PrivacyPolicy = () => {
         <LinkRow label="Read the full Privacy Policy" path="/privacy" />
         <LinkRow label="Delete your account" path="/delete-account" />
 
-        <Text className="mt-6 text-sm text-slate-500">
-          Questions? Email {CONTACT_EMAIL}
-        </Text>
+        {CONTACT_EMAIL ? (
+          <Text className="mt-6 text-sm text-slate-500">
+            Questions? Email {CONTACT_EMAIL}
+          </Text>
+        ) : null}
       </ScrollView>
     </SafeAreaView>
   );
