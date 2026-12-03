@@ -32,7 +32,7 @@ import { Ionicons } from "@expo/vector-icons";
 type ButtonTone = "primary" | "secondary" | "danger" | "success";
 
 const BUTTON_TONES: Record<ButtonTone, { box: string; label: string; spinner: string }> = {
-  primary: { box: "bg-cyan-600", label: "text-white", spinner: "#ffffff" },
+  primary: { box: "bg-primary-600", label: "text-white", spinner: "#ffffff" },
   secondary: { box: "border border-slate-300 bg-white", label: "text-slate-700", spinner: "#475569" },
   danger: { box: "bg-rose-600", label: "text-white", spinner: "#ffffff" },
   success: { box: "bg-emerald-600", label: "text-white", spinner: "#ffffff" },
@@ -276,7 +276,7 @@ export function ChoiceList({
         const row = [
           "flex-row items-center gap-3 px-4 py-3",
           index > 0 ? "border-t border-slate-100" : "",
-          off ? "bg-slate-50" : isOn ? "bg-cyan-50" : "bg-white",
+          off ? "bg-slate-50" : isOn ? "bg-primary-50" : "bg-white",
         ].join(" ");
 
         return (
@@ -298,7 +298,7 @@ export function ChoiceList({
                 </Text>
               ) : null}
             </View>
-            {isOn ? <Ionicons name="checkmark" size={18} color="#0891b2" /> : null}
+            {isOn ? <Ionicons name="checkmark" size={18} color="#2457F5" /> : null}
           </Pressable>
         );
       })}

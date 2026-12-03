@@ -19,7 +19,7 @@ export interface DisplaySettings {
   sexTerminology: SexTerminology;
 }
 
-const STORAGE_KEY = "pigeon-pulse-settings";
+const STORAGE_KEY = "pigeonrace-settings";
 const DEFAULTS: DisplaySettings = { velocityUnit: "YPM", sexTerminology: "traditional" };
 
 /** Every mounted reader, so a change on the settings screen reaches them all. */

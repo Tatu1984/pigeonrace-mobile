@@ -96,7 +96,7 @@ export function Segmented<T extends string | number>({
             <Pressable
               key={String(o.key)}
               onPress={() => onChange(o.key)}
-              className={"flex-1 items-center rounded-md px-2 py-2 " + (on ? "bg-cyan-600" : "")}
+              className={"flex-1 items-center rounded-md px-2 py-2 " + (on ? "bg-primary-600" : "")}
             >
               <Text className={"text-sm font-medium " + (on ? "text-white" : "text-slate-600")}>
                 {o.label}
@@ -113,7 +113,7 @@ export function Segmented<T extends string | number>({
 export const HEX_COLOR = /^#[0-9a-fA-F]{6}$/;
 
 const SWATCHES = [
-  "#1d4ed8", "#3b82f6", "#0891b2", "#22c55e", "#f59e0b",
+  "#1d4ed8", "#3b82f6", "#2457F5", "#22c55e", "#f59e0b",
   "#f97316", "#ef4444", "#a855f7", "#94a3b8", "#6b7280",
 ];
 

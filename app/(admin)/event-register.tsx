@@ -353,7 +353,7 @@ export default function EventRegister() {
             }}
             hitSlop={8}
           >
-            <Text className="text-sm font-medium text-cyan-700">Change</Text>
+            <Text className="text-sm font-medium text-primary-700">Change</Text>
           </Pressable>
         </View>
       ) : (

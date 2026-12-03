@@ -80,7 +80,7 @@ export function Chips<T extends string | number>({
               key={o.key}
               onPress={() => onChange(o.key)}
               className={`rounded-full border px-3 py-1.5 ${
-                active ? "border-cyan-600 bg-cyan-600" : "border-slate-200 bg-white"
+                active ? "border-primary-600 bg-primary-600" : "border-slate-200 bg-white"
               }`}
             >
               <Text className={`text-xs font-medium ${active ? "text-white" : "text-slate-600"}`}>

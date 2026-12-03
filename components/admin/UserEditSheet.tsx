@@ -372,7 +372,7 @@ export function UserEditSheet({
           </View>
         )}
         <View className="flex-1">
-          <Text className="text-sm font-medium text-cyan-700">
+          <Text className="text-sm font-medium text-primary-700">
             {shownPhoto ? "Change profile picture" : "Add a profile picture"}
           </Text>
           <Text className="text-xs text-slate-400">Cropped square, uploaded when you save.</Text>

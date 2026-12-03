@@ -200,7 +200,7 @@ const ProfileUpdate = () => {
 
       {loading ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : (
         <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : "height"} className="flex-1">

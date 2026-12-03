@@ -304,7 +304,7 @@ const RegisterInEvent = () => {
       <SafeAreaView className="flex-1 bg-white">
         <Header title="Register" />
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       </SafeAreaView>
     );
@@ -404,7 +404,7 @@ const RegisterInEvent = () => {
               Birds ({selected.length}/{reservedBirds})
             </Text>
             <TouchableOpacity onPress={() => router.push("/bird-new" as any)} className="flex-row items-center">
-              <Ionicons name="add-circle-outline" size={16} color="#189AB4" />
+              <Ionicons name="add-circle-outline" size={16} color="#2457F5" />
               <Text className="text-xs font-semibold text-primary ml-1">Add a bird</Text>
             </TouchableOpacity>
           </View>
@@ -432,7 +432,7 @@ const RegisterInEvent = () => {
                     <Ionicons
                       name={on ? "checkbox" : "square-outline"}
                       size={20}
-                      color={on ? "#189AB4" : "#9ca3af"}
+                      color={on ? "#2457F5" : "#9ca3af"}
                     />
                     <View className="ml-2 flex-1">
                       <Text className="text-sm font-semibold text-gray-800">{bandOf(b) || "No band"}</Text>
@@ -531,7 +531,7 @@ const RegisterInEvent = () => {
           className="border-2 border-primary py-4 rounded-lg items-center mt-3"
         >
           {busy === "later" ? (
-            <ActivityIndicator color="#189AB4" />
+            <ActivityIndicator color="#2457F5" />
           ) : (
             <Text className="text-primary font-bold text-base">
               {requiresPayment ? "Register & Pay Cash" : "Register & Pay Later"}

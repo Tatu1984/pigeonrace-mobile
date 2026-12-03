@@ -140,9 +140,9 @@ const Birds = () => {
             accessibilityLabel="Export my birds"
           >
             {exporting ? (
-              <ActivityIndicator size="small" color="#189AB4" />
+              <ActivityIndicator size="small" color="#2457F5" />
             ) : (
-              <Ionicons name="download-outline" size={18} color="#189AB4" />
+              <Ionicons name="download-outline" size={18} color="#2457F5" />
             )}
           </TouchableOpacity>
         </View>
@@ -172,7 +172,7 @@ const Birds = () => {
 
       {loading && birds.length === 0 ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : (
         <FlatList
@@ -244,7 +244,7 @@ const Birds = () => {
                   accessibilityLabel="Edit bird"
                   className="px-2"
                 >
-                  <Ionicons name="pencil" size={16} color="#189AB4" />
+                  <Ionicons name="pencil" size={16} color="#2457F5" />
                 </TouchableOpacity>
                 <Ionicons name="chevron-forward" size={16} color="#9CA3AF" />
               </TouchableOpacity>

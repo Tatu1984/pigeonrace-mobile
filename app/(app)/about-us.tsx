@@ -9,7 +9,7 @@ const AboutUs = () => {
     <SafeAreaView>
       <Header title="About Us" />
       <LinearGradient
-        colors={["#fff", "#aad4df", "#1a9ab4"]}
+        colors={["#fff", "#BFD0FF", "#2457F5"]}
         start={{ x: 0, y: 0.5 }} // Start from the left center
         end={{ x: 1, y: 0.5 }} // End at the right center
         className="mt-5 mx-0 px-4 py-6 rounded-2xl pl-5"
@@ -22,7 +22,7 @@ const AboutUs = () => {
         </Text>
       </LinearGradient>
       <LinearGradient
-        colors={["#fff", "#aad4df"]}
+        colors={["#fff", "#BFD0FF"]}
         start={{ x: 0, y: 0.5 }} // Start from the left center
         end={{ x: 1, y: 0.5 }} // End at the right center
         className="mt-5 mx-2 p-4 rounded-xl"

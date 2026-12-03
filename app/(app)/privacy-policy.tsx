@@ -10,7 +10,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
  * The full policy lives on the website — the same page the Play Store and App
  * Store listings link to — so there is one text to keep current, not two.
  */
-const SITE = "https://pigeon-pulse.vercel.app";
+const SITE = `https://${brand.domain}`;
 const CONTACT_EMAIL = brand.supportEmail;
 
 const LinkRow = ({ label, path }: { label: string; path: string }) => (

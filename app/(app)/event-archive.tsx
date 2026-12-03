@@ -57,7 +57,7 @@ export default function EventArchive() {
       <Header title="Race Archive" />
       {loading ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : error ? (
         <Text className="text-center text-red-500 mt-10 px-6">{error}</Text>
@@ -100,7 +100,7 @@ export default function EventArchive() {
                       {race.km != null ? ` / ${race.km} km` : ""} · {race.birdCount} birds
                     </Text>
                   </View>
-                  <Text className="text-xs text-cyan-700 font-semibold">Results</Text>
+                  <Text className="text-xs text-primary-700 font-semibold">Results</Text>
                 </TouchableOpacity>
               ))}
             </View>

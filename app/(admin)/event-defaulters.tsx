@@ -656,13 +656,13 @@ export default function EventDefaulters() {
                   }
                   className={`flex-row items-center gap-3 px-4 py-3 ${
                     index > 0 ? "border-t border-slate-100" : ""
-                  } ${on ? "bg-cyan-50" : ""}`}
+                  } ${on ? "bg-primary-50" : ""}`}
                 >
                   {mayList ? (
                     <Ionicons
                       name={on ? "checkbox" : "square-outline"}
                       size={18}
-                      color={on ? "#0891b2" : "#94a3b8"}
+                      color={on ? "#2457F5" : "#94a3b8"}
                     />
                   ) : null}
                   <Text className="text-sm text-slate-900">Bird #{b.birdNo ?? "?"}</Text>

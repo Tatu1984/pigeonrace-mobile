@@ -380,7 +380,7 @@ export function BasketEntries({
         )}
         {rows.length > limit ? (
           <Pressable onPress={() => setLimit(limit + PAGE * 2)} className="mt-2">
-            <Text className="text-center text-xs font-medium text-cyan-700">
+            <Text className="text-center text-xs font-medium text-primary-700">
               Showing {limit} of {rows.length} — show more
             </Text>
           </Pressable>

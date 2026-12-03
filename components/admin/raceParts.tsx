@@ -184,7 +184,7 @@ export function CheckRow({
       <Ionicons
         name={on ? "checkbox" : "square-outline"}
         size={22}
-        color={on ? "#0891b2" : "#94a3b8"}
+        color={on ? "#2457F5" : "#94a3b8"}
       />
       <View className="min-w-0 flex-1">
         <Text className="text-sm font-medium text-slate-900">{label}</Text>

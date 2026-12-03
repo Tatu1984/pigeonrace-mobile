@@ -350,7 +350,7 @@ export default function AdminUsers() {
                   <Pressable
                     key={t.key}
                     onPress={() => setTab(t.key)}
-                    className={`flex-1 rounded-lg py-2 ${active ? "bg-cyan-600" : ""}`}
+                    className={`flex-1 rounded-lg py-2 ${active ? "bg-primary-600" : ""}`}
                   >
                     <Text
                       className={`text-center text-sm font-medium ${
@@ -601,7 +601,7 @@ export default function AdminUsers() {
                           <Ionicons
                             name={on ? "checkbox" : "square-outline"}
                             size={20}
-                            color={on ? "#0891b2" : "#cbd5e1"}
+                            color={on ? "#2457F5" : "#cbd5e1"}
                           />
                         ) : undefined
                       }

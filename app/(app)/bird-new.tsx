@@ -253,7 +253,7 @@ export default function BirdNew() {
       <SafeAreaView className="flex-1 bg-white">
         <Header title="Edit Bird" />
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       </SafeAreaView>
     );
@@ -295,7 +295,7 @@ export default function BirdNew() {
                   <Switch
                     value={isPublic}
                     onValueChange={setIsPublic}
-                    trackColor={{ true: "#189AB4" }}
+                    trackColor={{ true: "#2457F5" }}
                   />
                 </View>
 

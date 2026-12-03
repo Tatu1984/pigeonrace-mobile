@@ -48,7 +48,7 @@ function MenuItem({ item, isLast, onPress }: { item: typeof NAV_ITEMS[0]; isLast
     >
       <View style={s.menuLeft}>
         <View style={s.iconBox}>
-          <Ionicons name={item.icon} size={18} color="#189AB4" />
+          <Ionicons name={item.icon} size={18} color="#2457F5" />
         </View>
         <Text style={s.menuLabel}>{item.title}</Text>
       </View>
@@ -120,7 +120,7 @@ export default function Settings() {
           <View style={[s.menuItem, s.menuItemBorder]}>
             <View style={s.menuLeft}>
               <View style={s.iconBox}>
-                <Ionicons name="speedometer-outline" size={18} color="#189AB4" />
+                <Ionicons name="speedometer-outline" size={18} color="#2457F5" />
               </View>
               <Text style={s.menuLabel}>Velocity: {velocityUnit === "MPM" ? "Metres / min" : "Yards / min"}</Text>
             </View>
@@ -132,7 +132,7 @@ export default function Settings() {
           <View style={s.menuItem}>
             <View style={s.menuLeft}>
               <View style={s.iconBox}>
-                <Ionicons name="male-female-outline" size={18} color="#189AB4" />
+                <Ionicons name="male-female-outline" size={18} color="#2457F5" />
               </View>
               <Text style={s.menuLabel}>
                 Sex labels: {sexTerminology === "neutral" ? "Male / Female" : "Cock / Hen"}
@@ -149,7 +149,7 @@ export default function Settings() {
         <TouchableOpacity style={[s.section, s.actionRow]} onPress={handleShare} activeOpacity={0.6}>
           <View style={s.menuLeft}>
             <View style={s.iconBox}>
-              <Ionicons name="share-social-outline" size={18} color="#189AB4" />
+              <Ionicons name="share-social-outline" size={18} color="#2457F5" />
             </View>
             <Text style={s.menuLabel}>Share This App</Text>
           </View>
@@ -192,7 +192,7 @@ const s = StyleSheet.create({
   root: { flex: 1, backgroundColor: "#f3f4f6" },
   scroll: { paddingBottom: 40 },
   header: {
-    backgroundColor: "#189AB4",
+    backgroundColor: "#2457F5",
     paddingHorizontal: 16,
     paddingTop: 8,
     paddingBottom: 24,

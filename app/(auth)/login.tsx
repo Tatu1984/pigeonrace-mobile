@@ -1,4 +1,5 @@
 import { brand } from "@/brand";
+import { BrandMark } from "@/components/BrandMark";
 /* eslint-disable react/no-unescaped-entities */
 import { useAuth } from "@/context";
 import { Ionicons } from "@expo/vector-icons";
@@ -66,18 +67,19 @@ const Login = () => {
   };
   return (
     <View className="flex-1 bg-white px-6 py-10">
-      <View className="mt-16">
-        <Text className="text-4xl font-bold text-cyan-600 text-center">
+      <View className="mt-12 items-center">
+        <BrandMark size={72} />
+        <Text className="text-3xl font-extrabold text-gray-900 text-center mt-6">
           Welcome to {brand.name}
         </Text>
-        <Text className="text-base mt-4 text-center">
-          Welcome back you've been missed!
+        <Text className="text-base mt-2 text-center text-gray-500">
+          Sign in to follow races, manage your birds and pay entries.
         </Text>
       </View>
 
       <View className="mt-16">
         {/* Username Input */}
-        <View className="border-2 border-cyan-600 rounded-xl px-4 py-4 bg-gray-50">
+        <View className="border-2 border-primary-600 rounded-xl px-4 py-4 bg-gray-50">
           <TextInput
             placeholder="Username"
             placeholderTextColor="#9CA3AF"
@@ -107,14 +109,11 @@ const Login = () => {
           </TouchableOpacity>
         </View>
 
-        {/* Forgot Password Link */}
-        <View className="mt-4 items-end">
-          <Pressable>
-            <Text className="text-cyan-600 font-medium">
-              Forgot your password?
-            </Text>
-          </Pressable>
-        </View>
+        {/* No self-service reset on the server yet: point people to the organiser
+            instead of a link that does nothing (store review rejects dead buttons). */}
+        <Text className="mt-4 text-right text-xs text-gray-500">
+          Forgot your password? Contact your race organiser.
+        </Text>
 
         {problem ? (
           <View className="mt-6 rounded-xl border border-rose-200 bg-rose-50 p-3">
@@ -124,7 +123,7 @@ const Login = () => {
 
         {/* Sign In Button */}
         <TouchableOpacity
-          className={`rounded-xl py-4 mt-8 ${isLoading ? "bg-cyan-400" : "bg-cyan-600"}`}
+          className={`rounded-xl py-4 mt-8 ${isLoading ? "bg-primary-400" : "bg-primary-600"}`}
           onPress={handelLogin}
           disabled={isLoading}
         >
@@ -143,29 +142,6 @@ const Login = () => {
           </Link>
         </View>
 
-        {/* Social Login Section */}
-        <View className="mt-8">
-          <Text className="text-center text-cyan-600 mb-6">
-            Or continue with
-          </Text>
-
-          <View className="flex-row justify-center gap-4">
-            {/* Google Button */}
-            <TouchableOpacity className="bg-gray-200 rounded-lg p-4 w-16 h-16 items-center justify-center">
-              <Text className="text-2xl font-bold">G</Text>
-            </TouchableOpacity>
-
-            {/* Facebook Button */}
-            <TouchableOpacity className="bg-gray-200 rounded-lg p-4 w-16 h-16 items-center justify-center">
-              <Ionicons name="logo-facebook" size={28} color="#000" />
-            </TouchableOpacity>
-
-            {/* Apple Button */}
-            <TouchableOpacity className="bg-gray-200 rounded-lg p-4 w-16 h-16 items-center justify-center">
-              <Ionicons name="logo-apple" size={28} color="#000" />
-            </TouchableOpacity>
-          </View>
-        </View>
       </View>
     </View>
   );

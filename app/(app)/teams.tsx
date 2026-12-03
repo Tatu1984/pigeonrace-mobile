@@ -224,7 +224,7 @@ const Teams = () => {
 
       {loading ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : (
         <ScrollView
@@ -261,7 +261,7 @@ const Teams = () => {
                         className="flex-row items-center px-3 py-3 bg-gray-50"
                         onPress={() => setSelected({ teamId: team.id, eventId: events[0]?.id ?? -1 })}
                       >
-                        <Ionicons name="people" size={18} color={teamActive ? "#189AB4" : "#6b7280"} />
+                        <Ionicons name="people" size={18} color={teamActive ? "#2457F5" : "#6b7280"} />
                         <View className="flex-1 ml-2">
                           <Text className="text-sm font-semibold text-gray-800">{team.name}</Text>
                           <Text className="text-[11px] text-gray-500">

@@ -188,9 +188,9 @@ export default function MyRegistration() {
                 className="flex-row items-center border border-primary rounded-lg px-3 py-2 bg-white"
               >
                 {working === "receipt" ? (
-                  <ActivityIndicator size="small" color="#189AB4" />
+                  <ActivityIndicator size="small" color="#2457F5" />
                 ) : (
-                  <Ionicons name="receipt-outline" size={16} color="#189AB4" />
+                  <Ionicons name="receipt-outline" size={16} color="#2457F5" />
                 )}
                 <Text className="text-primary text-xs font-semibold ml-1">Receipt (PDF)</Text>
               </TouchableOpacity>
@@ -323,7 +323,7 @@ export default function MyRegistration() {
                   </View>
                 )}
               </View>
-              <Text className="font-bold text-cyan-700">${item.total.toFixed(2)}</Text>
+              <Text className="font-bold text-primary-700">${item.total.toFixed(2)}</Text>
             </View>
             <View className="gap-1">
               <FeeRow label="Entry Fee" value={item.entryFeeValue} />

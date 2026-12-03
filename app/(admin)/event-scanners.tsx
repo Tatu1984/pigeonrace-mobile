@@ -226,7 +226,7 @@ export default function EventScanners() {
                     title={u.scannerSerial}
                     subtitle={`${u.scanCount} scans · ${since(u.lastSeenAt)}`}
                     right={mayManage ? "Map" : undefined}
-                    rightTone="text-cyan-600"
+                    rightTone="text-primary-600"
                     onPress={mayManage ? () => openMapper(u.scannerSerial, null) : undefined}
                   />
                 ))}

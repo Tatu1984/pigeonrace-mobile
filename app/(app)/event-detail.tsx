@@ -57,7 +57,7 @@ function Shortcut({
       onPress={onPress}
       className="flex-row items-center border border-gray-200 rounded-full px-3 py-1.5 mr-2 bg-white"
     >
-      <Ionicons name={icon} size={14} color="#189AB4" />
+      <Ionicons name={icon} size={14} color="#2457F5" />
       <Text className="text-xs font-semibold text-gray-700 ml-1">{label}</Text>
     </TouchableOpacity>
   );
@@ -104,7 +104,7 @@ const EventDetail = () => {
       <SafeAreaView className="flex-1 bg-white">
         <Header title="Event" />
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       </SafeAreaView>
     );
@@ -186,7 +186,7 @@ const EventDetail = () => {
       <View style={{ flexDirection: "row", marginHorizontal: 16, marginTop: 12, gap: 8 }}>
         {event.isOpen === 1 || event.isOpen === true ? (
           <TouchableOpacity
-            style={{ flex: 1, backgroundColor: "#189AB4", paddingVertical: 11, borderRadius: 8, alignItems: "center" }}
+            style={{ flex: 1, backgroundColor: "#2457F5", paddingVertical: 11, borderRadius: 8, alignItems: "center" }}
             onPress={() => router.push({ pathname: "/register-in-event", params: { eventId: id } } as any)}
           >
             <Text style={{ color: "white", fontWeight: "700", fontSize: 14 }}>
@@ -196,12 +196,12 @@ const EventDetail = () => {
         ) : null}
         {registered ? (
           <TouchableOpacity
-            style={{ flex: 1, borderWidth: 1, borderColor: "#189AB4", paddingVertical: 11, borderRadius: 8, alignItems: "center" }}
+            style={{ flex: 1, borderWidth: 1, borderColor: "#2457F5", paddingVertical: 11, borderRadius: 8, alignItems: "center" }}
             onPress={() =>
               router.push({ pathname: "/my-registration", params: { eventId: id, eventName } } as any)
             }
           >
-            <Text style={{ color: "#189AB4", fontWeight: "700", fontSize: 14 }}>My registration</Text>
+            <Text style={{ color: "#2457F5", fontWeight: "700", fontSize: 14 }}>My registration</Text>
           </TouchableOpacity>
         ) : null}
         {liveRace ? (

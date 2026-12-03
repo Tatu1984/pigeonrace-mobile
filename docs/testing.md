@@ -1,7 +1,7 @@
 # Testing — pigeonrace-mobile
 
 How to check a change before it ships. The API side (and the server
-benchmarks) is covered in `pigeon_pulse/docs/testing.md`.
+benchmarks) is covered in `pigeonrace-web/docs/testing.md`.
 
 ## 1. Static checks (no device)
 
@@ -28,10 +28,10 @@ Compare counts, not output: `npx tsc --noEmit -p . | grep -c "error TS"`.
 | EAS `preview` / `production` builds | `https://pigeonrace.infinititechpartners.com/api` (eas.json) |
 | EAS `aws` profile | `http://52.35.79.242/api` (plain HTTP — testing only) |
 
-For local API work, run the web app (`pigeon_pulse`, see its testing doc
+For local API work, run the web app (`pigeonrace-web`, see its testing doc
 section 2 for a throwaway database) and point `EXPO_PUBLIC_API_URL` at
 `http://<your-LAN-IP>:3000/api`. Check the sign-in route the app uses with
-`bun scripts/probe-login.ts` in `pigeon_pulse`.
+`bun scripts/probe-login.ts` in `pigeonrace-web`.
 
 ## 3. Device checks (Expo Go / dev build)
 

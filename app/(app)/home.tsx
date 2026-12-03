@@ -1,3 +1,4 @@
+import { BrandMark } from "@/components/BrandMark";
 import { useAuth, useBirds, useEvents } from "@/context";
 import api from "@/service/api.service";
 import { Ionicons, MaterialIcons } from "@expo/vector-icons";
@@ -91,16 +92,17 @@ export default function HomeScreen() {
         {/* HEADER */}
         <View className="px-4 pt-2 flex-row items-center justify-between">
           <View className="flex-row items-center gap-3">
-            <TouchableOpacity onPress={() => router.push("/settings" as any)}>
-              <MaterialIcons name="menu" size={28} color="#000" />
+            <TouchableOpacity onPress={() => router.push("/settings" as any)} accessibilityLabel="Open menu">
+              <MaterialIcons name="menu" size={28} color="#0B1220" />
             </TouchableOpacity>
+            <BrandMark size={34} />
             <View>
               <Text className="text-xs text-gray-500">Welcome back</Text>
               <Text className="text-lg font-bold text-gray-900">{firstName}</Text>
             </View>
           </View>
-          <TouchableOpacity onPress={() => router.push("/notifications" as any)}>
-            <Ionicons name="notifications-outline" size={24} color="#000" />
+          <TouchableOpacity onPress={() => router.push("/notifications" as any)} accessibilityLabel="Notifications">
+            <Ionicons name="notifications-outline" size={24} color="#0B1220" />
           </TouchableOpacity>
         </View>
 
@@ -111,8 +113,8 @@ export default function HomeScreen() {
             className="flex-1 bg-white rounded-2xl p-4 border border-gray-100"
             onPress={() => router.push("/birds" as any)}
           >
-            <View className="w-9 h-9 rounded-full bg-blue-50 items-center justify-center mb-2">
-              <Ionicons name="egg-outline" size={18} color="#189AB4" />
+            <View className="w-9 h-9 rounded-full bg-primary-50 items-center justify-center mb-2">
+              <Ionicons name="egg-outline" size={18} color="#2457F5" />
             </View>
             <Text className="text-2xl font-bold text-gray-900">
               {!birdsDone && !birds.length ? "—" : birds.length}
@@ -154,7 +156,7 @@ export default function HomeScreen() {
         {/* QUICK ACTIONS */}
         <View className="px-4 mt-5 flex-row gap-3">
           {[
-            { label: "My Events", icon: "list-outline" as const, href: "/my-events", color: "#189AB4" },
+            { label: "My Events", icon: "list-outline" as const, href: "/my-events", color: "#2457F5" },
             { label: "My Birds", icon: "egg-outline" as const, href: "/birds", color: "#8b5cf6" },
             { label: "Payments", icon: "card-outline" as const, href: "/payments", color: "#f59e0b" },
             { label: "Results", icon: "trophy-outline" as const, href: "/result", color: "#10b981" },
@@ -178,13 +180,13 @@ export default function HomeScreen() {
               <Text className="text-base font-bold text-gray-900">Live Races</Text>
             </View>
             <TouchableOpacity onPress={() => router.push("/races" as any)}>
-              <Text className="text-xs text-blue-500">See All</Text>
+              <Text className="text-xs font-semibold text-primary">See All</Text>
             </TouchableOpacity>
           </View>
 
           {racesLoading ? (
             <View className="mx-4 bg-white rounded-2xl p-6 items-center">
-              <ActivityIndicator size="small" color="#189AB4" />
+              <ActivityIndicator size="small" color="#2457F5" />
             </View>
           ) : liveRaces.length === 0 ? (
             <View className="mx-4 bg-white rounded-2xl p-5 items-center border border-gray-100">
@@ -232,13 +234,13 @@ export default function HomeScreen() {
           <View className="flex-row justify-between items-center px-4 mb-3">
             <Text className="text-base font-bold text-gray-900">Events</Text>
             <TouchableOpacity onPress={() => router.push("/events" as any)}>
-              <Text className="text-xs text-blue-500">See All</Text>
+              <Text className="text-xs font-semibold text-primary">See All</Text>
             </TouchableOpacity>
           </View>
 
           {eventsLoading && !events.length ? (
             <View className="mx-4 bg-white rounded-2xl p-6 items-center">
-              <ActivityIndicator size="small" color="#189AB4" />
+              <ActivityIndicator size="small" color="#2457F5" />
             </View>
           ) : liveEvents.length === 0 && openEvents.length === 0 ? (
             <View className="mx-4 bg-white rounded-2xl p-5 items-center border border-gray-100">
@@ -268,7 +270,7 @@ export default function HomeScreen() {
                     <Text className="text-[10px] text-gray-400 mt-1">
                       {item.eventDate ? new Date(item.eventDate).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : ""}
                     </Text>
-                    <View className={`mt-3 rounded-lg py-1.5 items-center ${isLive ? "bg-red-500" : "bg-blue-500"}`}>
+                    <View className={`mt-3 rounded-lg py-1.5 items-center ${isLive ? "bg-red-500" : "bg-primary"}`}>
                       <Text className="text-white text-xs font-semibold">
                         {isLive ? "Watch" : "View"}
                       </Text>
@@ -286,7 +288,7 @@ export default function HomeScreen() {
             <View className="flex-row justify-between items-center px-4 mb-3">
               <Text className="text-base font-bold text-gray-900">Pending Bills</Text>
               <TouchableOpacity onPress={() => router.push("/payments" as any)}>
-                <Text className="text-xs text-blue-500">See All</Text>
+                <Text className="text-xs font-semibold text-primary">See All</Text>
               </TouchableOpacity>
             </View>
             {pendingPayments.slice(0, 3).map((p) => (

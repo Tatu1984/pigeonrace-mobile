@@ -434,7 +434,7 @@ const RaceBetting = () => {
                       <Ionicons
                         name={picked ? "checkbox" : "square-outline"}
                         size={20}
-                        color={picked ? "#189AB4" : "#9ca3af"}
+                        color={picked ? "#2457F5" : "#9ca3af"}
                       />
                       <View className="ml-3">
                         <Text className="text-sm font-medium">
@@ -485,7 +485,7 @@ const RaceBetting = () => {
               className={`flex-[1.4] rounded-lg border border-primary py-3 items-center ${paying || placingCash ? "opacity-50" : ""}`}
             >
               {placingCash ? (
-                <ActivityIndicator color="#189AB4" size="small" />
+                <ActivityIndicator color="#2457F5" size="small" />
               ) : (
                 <Text className="text-sm font-bold text-primary">Cash later</Text>
               )}

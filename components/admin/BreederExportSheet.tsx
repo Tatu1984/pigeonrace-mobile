@@ -81,7 +81,7 @@ export function BreederExportSheet({ open, onClose }: { open: boolean; onClose: 
               <Ionicons
                 name={on ? "checkbox" : "square-outline"}
                 size={20}
-                color={on ? "#0891b2" : "#cbd5e1"}
+                color={on ? "#2457F5" : "#cbd5e1"}
               />
               <Text className="flex-1 text-sm text-slate-900">{f.label}</Text>
             </Pressable>

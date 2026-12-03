@@ -546,7 +546,7 @@ export default function RegistrationDetail() {
             action={
               mayPartner ? (
                 <Pressable onPress={() => setPartnerOpen(true)} hitSlop={8}>
-                  <Text className="text-sm font-medium text-cyan-700">Add partner</Text>
+                  <Text className="text-sm font-medium text-primary-700">Add partner</Text>
                 </Pressable>
               ) : null
             }

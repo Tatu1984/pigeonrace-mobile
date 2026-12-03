@@ -151,14 +151,14 @@ export function Chips({
             key={o.key}
             onPress={() => onPick(o.key)}
             className={`rounded-lg border px-3 py-1.5 ${
-              on ? "border-cyan-600 bg-cyan-600" : "border-slate-200 bg-white"
+              on ? "border-primary-600 bg-primary-600" : "border-slate-200 bg-white"
             }`}
           >
             <Text className={`text-xs font-medium ${on ? "text-white" : "text-slate-700"}`}>
               {o.label}
             </Text>
             {o.hint ? (
-              <Text className={`text-[10px] ${on ? "text-cyan-100" : "text-slate-400"}`}>{o.hint}</Text>
+              <Text className={`text-[10px] ${on ? "text-primary-100" : "text-slate-400"}`}>{o.hint}</Text>
             ) : null}
           </Pressable>
         );

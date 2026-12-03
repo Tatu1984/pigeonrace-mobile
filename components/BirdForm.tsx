@@ -207,7 +207,7 @@ export function BirdForm({
         <Switch
           value={value.attention}
           onValueChange={(v) => onChange({ attention: v })}
-          trackColor={{ true: "#189AB4" }}
+          trackColor={{ true: "#2457F5" }}
         />
       </View>
     </View>

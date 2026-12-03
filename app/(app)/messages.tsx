@@ -95,10 +95,10 @@ export default function Messages() {
               {loadingMore ? (
                 <ActivityIndicator size="small" />
               ) : (
-                <Text className="text-cyan-600 font-semibold">Load more</Text>
+                <Text className="text-primary-600 font-semibold">Load more</Text>
               )}
             </TouchableOpacity>
-          ) : null
+          ) : undefined
         }
         renderItem={({ item }) => (
           <TouchableOpacity
@@ -113,8 +113,8 @@ export default function Messages() {
             className="bg-white border border-gray-200 rounded-xl p-4"
           >
             <View className="flex-row items-center gap-2 mb-2">
-              <View className="bg-cyan-50 border border-cyan-200 rounded-full px-2 py-0.5">
-                <Text className="text-cyan-700 text-[10px] font-medium">
+              <View className="bg-primary-50 border border-primary-200 rounded-full px-2 py-0.5">
+                <Text className="text-primary-700 text-[10px] font-medium">
                   {item.event?.shortName ?? item.event?.name ?? "Event"}
                 </Text>
               </View>
@@ -132,7 +132,7 @@ export default function Messages() {
                 </Text>
               </View>
             </View>
-            <Text className="text-xs text-cyan-700 font-semibold mt-2">Read more →</Text>
+            <Text className="text-xs text-primary-700 font-semibold mt-2">Read more →</Text>
           </TouchableOpacity>
         )}
       />

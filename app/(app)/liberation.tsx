@@ -75,9 +75,10 @@ interface QueuedPing {
  * background task runs outside React, so axios defaults/interceptors
  * set elsewhere are not guaranteed; we build a standalone client.
  * ------------------------------------------------------------------ */
-const PRODUCTION_API_URL =
-  process.env.EXPO_PUBLIC_API_URL || "https://pigeon-pulse.vercel.app/api";
-const inProduction = process.env.EXPO_PUBLIC_NODE_ENV === "production";
+// Same rules as service/api.service.ts: any release build talks to the deployed
+// portal, whatever EXPO_PUBLIC_NODE_ENV says.
+const PRODUCTION_API_URL = brand.apiUrl;
+const inProduction = !__DEV__ || process.env.EXPO_PUBLIC_NODE_ENV === "production";
 
 const resolveApiUrl = (): string => {
   if (inProduction) return PRODUCTION_API_URL;

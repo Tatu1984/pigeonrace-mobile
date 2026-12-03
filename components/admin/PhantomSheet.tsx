@@ -252,7 +252,7 @@ export function PhantomSheet({
                         : "no arrival time recorded"
                     }
                     right={canManage ? "Match" : null}
-                    rightTone="text-cyan-600"
+                    rightTone="text-primary-600"
                     onPress={
                       canManage
                         ? () => {
@@ -288,7 +288,7 @@ export function PhantomSheet({
                     }
                     subtitle={i.note || "no reason given"}
                     right={canManage && i.inventoryItemId != null ? "Re-include" : null}
-                    rightTone="text-cyan-600"
+                    rightTone="text-primary-600"
                     onPress={
                       canManage && i.inventoryItemId != null
                         ? () => reinclude(i.inventoryItemId!)

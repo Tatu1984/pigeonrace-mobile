@@ -129,7 +129,7 @@ const SWATCHES = [
   "#ea580c",
   "#d97706",
   "#16a34a",
-  "#0891b2",
+  "#2457F5",
   "#2563eb",
   "#7c3aed",
   "#db2777",
@@ -673,7 +673,7 @@ export default function EventGroups() {
                         )}
                         {list.length > 40 && showAll !== group.id ? (
                           <Pressable onPress={() => setShowAll(group.id)} className="mt-2">
-                            <Text className="text-xs font-medium text-cyan-700">
+                            <Text className="text-xs font-medium text-primary-700">
                               Showing 40 of {list.length} — show all
                             </Text>
                           </Pressable>

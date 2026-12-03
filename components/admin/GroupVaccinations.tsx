@@ -217,8 +217,8 @@ export function GroupVaccinations({
         <Caption>Vaccination records</Caption>
         {mayManage ? (
           <Pressable onPress={startNew} hitSlop={8} className="mt-3 flex-row items-center gap-1">
-            <Ionicons name="add" size={14} color="#0891b2" />
-            <Text className="text-xs font-medium text-cyan-700">Add</Text>
+            <Ionicons name="add" size={14} color="#2457F5" />
+            <Text className="text-xs font-medium text-primary-700">Add</Text>
           </Pressable>
         ) : null}
       </View>

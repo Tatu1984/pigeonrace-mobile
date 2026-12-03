@@ -396,7 +396,7 @@ export default function EventRules() {
                 key={s}
                 onPress={() => setForm({ ...form, title: s })}
                 className={`rounded-md border px-2 py-1 ${
-                  form.title === s ? "border-cyan-600 bg-cyan-50" : "border-slate-200 bg-white"
+                  form.title === s ? "border-primary-600 bg-primary-50" : "border-slate-200 bg-white"
                 }`}
               >
                 <Text className="text-[11px] text-slate-600">{s}</Text>

@@ -47,7 +47,7 @@ export default function EventRules() {
       <Header title="Rules" />
       {loading ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : error || !data ? (
         <Text className="text-center text-red-500 mt-10 px-6">{error ?? "No rules found."}</Text>

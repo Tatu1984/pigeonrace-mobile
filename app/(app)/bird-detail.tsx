@@ -118,7 +118,7 @@ const LOCATION_TONE: Record<BirdLocation["status"], { icon: React.ComponentProps
   LOST: { icon: "alert-circle-outline", color: "#e11d48" },
   ARRIVED: { icon: "home-outline", color: "#16a34a" },
   BASKETED: { icon: "basket-outline", color: "#d97706" },
-  HELD: { icon: "person-outline", color: "#189AB4" },
+  HELD: { icon: "person-outline", color: "#2457F5" },
 };
 
 const ACTIVITY_LABEL: Record<HistoryEntry["type"], string> = {
@@ -173,7 +173,7 @@ function ActionButton({
       className="mb-2 mr-2 flex-row items-center rounded-full border border-gray-300 bg-white px-3 py-2"
       style={{ opacity: disabled ? 0.5 : 1 }}
     >
-      <Ionicons name={icon} size={14} color="#189AB4" />
+      <Ionicons name={icon} size={14} color="#2457F5" />
       <Text className="ml-1 text-xs font-medium text-gray-800">{label}</Text>
     </TouchableOpacity>
   );
@@ -249,7 +249,7 @@ function RaceTable({
             <Text
               className="w-10 text-base font-bold"
               style={{
-                color: e.position === 1 ? "#eab308" : e.position != null && e.position <= 3 ? "#189AB4" : "#111827",
+                color: e.position === 1 ? "#eab308" : e.position != null && e.position <= 3 ? "#2457F5" : "#111827",
               }}
             >
               {e.position != null ? `#${e.position}` : "—"}
@@ -607,7 +607,7 @@ export default function BirdDetail() {
           {(isOwner || isPublic) && (
             <ActionButton icon="share-social-outline" label="Share" onPress={share} />
           )}
-          {busy ? <ActivityIndicator size="small" color="#189AB4" /> : null}
+          {busy ? <ActivityIndicator size="small" color="#2457F5" /> : null}
         </View>
 
         {bird.isLost === 1 && (
@@ -668,7 +668,7 @@ export default function BirdDetail() {
         ) : null}
 
         {historyLoading ? (
-          <ActivityIndicator className="mt-6" color="#189AB4" />
+          <ActivityIndicator className="mt-6" color="#2457F5" />
         ) : arrived.length === 0 ? (
           <View className="mt-4 rounded-xl border border-gray-200 p-6">
             <Text className="text-center text-sm text-gray-500">No race results yet.</Text>
@@ -736,7 +736,7 @@ export default function BirdDetail() {
               })}
             </ScrollView>
             {seasonLoading ? (
-              <ActivityIndicator className="mt-3" color="#189AB4" />
+              <ActivityIndicator className="mt-3" color="#2457F5" />
             ) : seasonImageCount === 0 ? (
               <Text className="mt-3 text-xs text-gray-500">
                 The organiser has not filed any photos of this bird for that season.

@@ -1,4 +1,5 @@
 import { brand } from "@/brand";
+import { BrandMark } from "@/components/BrandMark";
 // app/signup.tsx
 import { useAuth } from "@/context/AuthContext";
 import { Ionicons } from "@expo/vector-icons";
@@ -87,7 +88,7 @@ const Signup = () => {
     const err = showError(key);
     return (
       <View className="mt-6">
-        <View className={`border-2 ${err ? "border-red-400" : "border-cyan-600"} rounded-xl px-4 py-4 bg-gray-50`}>
+        <View className={`border-2 ${err ? "border-red-400" : "border-primary-600"} rounded-xl px-4 py-4 bg-gray-50`}>
           <TextInput
             placeholder={placeholder}
             placeholderTextColor="#9CA3AF"
@@ -109,16 +110,17 @@ const Signup = () => {
 
   return (
     <View className="flex-1 bg-white px-6 py-10">
-      <View className="mt-16">
-        <Text className="text-3xl font-bold text-cyan-600">
-          Welcome to {brand.name}
+      <View className="mt-8 items-center">
+        <BrandMark size={60} />
+        <Text className="text-3xl font-extrabold text-gray-900 text-center mt-5">
+          Join {brand.name}
         </Text>
-        <Text className="text-base mt-4 text-center">
-          Create an account so you can explore all the existing jobs
+        <Text className="text-base mt-2 text-center text-gray-500">
+          Create a free account to register birds, enter events and follow races live.
         </Text>
       </View>
 
-      <View className="mt-16">
+      <View className="mt-8">
         {field("firstName", "First Name")}
         {field("lastName", "Last Name")}
         {field("email", "Email", { keyboardType: "email-address" })}
@@ -163,7 +165,7 @@ const Signup = () => {
         </View>
 
         <TouchableOpacity
-          className="bg-cyan-600 rounded-xl py-4 mt-8"
+          className="bg-primary-600 rounded-xl py-4 mt-8"
           onPress={handleSignUp}
           disabled={isLoading}
         >
@@ -181,22 +183,6 @@ const Signup = () => {
           </Link>
         </View>
 
-        <View className="mt-8">
-          <Text className="text-center text-cyan-600 mb-6">
-            Or continue with
-          </Text>
-          <View className="flex-row justify-center gap-4">
-            <TouchableOpacity className="bg-gray-200 rounded-lg p-4 w-16 h-16 items-center justify-center">
-              <Text className="text-2xl font-bold">G</Text>
-            </TouchableOpacity>
-            <TouchableOpacity className="bg-gray-200 rounded-lg p-4 w-16 h-16 items-center justify-center">
-              <Ionicons name="logo-facebook" size={28} color="#000" />
-            </TouchableOpacity>
-            <TouchableOpacity className="bg-gray-200 rounded-lg p-4 w-16 h-16 items-center justify-center">
-              <Ionicons name="logo-apple" size={28} color="#000" />
-            </TouchableOpacity>
-          </View>
-        </View>
       </View>
     </View>
   );

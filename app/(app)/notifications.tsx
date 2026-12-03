@@ -176,7 +176,7 @@ export default function Notifications() {
                 disabled={marking}
                 className="flex-row items-center rounded-lg border border-primary px-3 py-1.5"
               >
-                <Ionicons name="checkmark-done-outline" size={14} color="#189AB4" />
+                <Ionicons name="checkmark-done-outline" size={14} color="#2457F5" />
                 <Text className="ml-1 text-xs font-semibold text-primary">
                   {marking ? "Marking…" : "Mark all read"}
                 </Text>

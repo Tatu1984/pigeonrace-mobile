@@ -47,7 +47,7 @@ interface Category {
 }
 
 const WEEKDAYS = ["S", "M", "T", "W", "T", "F", "S"];
-const FALLBACK = "#189AB4";
+const FALLBACK = "#2457F5";
 
 const sameDay = (a: Date, b: Date) =>
   a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
@@ -242,7 +242,7 @@ export default function RaceCalendar() {
                             height: 52,
                             backgroundColor: isSelected ? "#e8f6f9" : undefined,
                             borderWidth: isToday ? 1 : 0,
-                            borderColor: "#189AB4",
+                            borderColor: "#2457F5",
                           }}
                         >
                           <Text className={`text-xs ${isToday ? "font-bold text-primary" : "text-gray-800"}`}>

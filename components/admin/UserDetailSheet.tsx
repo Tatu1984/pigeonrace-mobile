@@ -120,7 +120,7 @@ export function UserDetailSheet({
               {user.phoneNumber ? (
                 <Pressable
                   onPress={() => Linking.openURL(`tel:${user.phoneNumber}`)}
-                  className="flex-row items-center gap-2 rounded-lg bg-cyan-600 px-3 py-2"
+                  className="flex-row items-center gap-2 rounded-lg bg-primary-600 px-3 py-2"
                 >
                   <Ionicons name="call-outline" size={14} color="#fff" />
                   <Text className="text-xs font-medium text-white">Call</Text>

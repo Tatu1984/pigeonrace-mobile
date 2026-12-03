@@ -1,4 +1,4 @@
-// Mirror of pigeon_pulse/src/lib/fee-calculator.ts — keep the two identical.
+// Mirror of pigeonrace-web/src/lib/fee-calculator.ts — keep the two identical.
 /**
  * Shared fee calculator — pure function, zero DB deps.
  * Used by both server (API routes) and client (UI components).

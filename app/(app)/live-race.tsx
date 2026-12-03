@@ -127,7 +127,7 @@ const bandOf = (b: RaceItem["bird"]) =>
 function Fact({ icon, label, value }: { icon: React.ComponentProps<typeof Ionicons>["name"]; label: string; value: string }) {
   return (
     <View className="flex-1 border border-gray-200 rounded-lg p-2 items-center">
-      <Ionicons name={icon} size={14} color="#189AB4" />
+      <Ionicons name={icon} size={14} color="#2457F5" />
       <Text className="font-bold text-xs mt-1 text-center" numberOfLines={1}>{value}</Text>
       <Text className="text-gray-400 text-[10px]">{label}</Text>
     </View>
@@ -280,7 +280,7 @@ const LiveRace = () => {
     const lines: RouteLine[] = [
       {
         id: "route",
-        color: "#189AB4",
+        color: "#2457F5",
         width: 3,
         points: [
           { latitude: wind.release.lat, longitude: wind.release.lon },
@@ -335,7 +335,7 @@ const LiveRace = () => {
       ? { text: "LIVE", bg: "#ef4444" }
       : race.status === "ENDED"
         ? { text: "FINISHED", bg: "#6b7280" }
-        : { text: race.status === "REGISTERING" ? "REGISTERING" : race.status, bg: "#189AB4" };
+        : { text: race.status === "REGISTERING" ? "REGISTERING" : race.status, bg: "#2457F5" };
   const hasStream = !!(race.youtubeUrl || race.facebookStreamUrl || race.facebookPageUrl);
 
   const header = (
@@ -390,7 +390,7 @@ const LiveRace = () => {
 
         <View className="flex-row flex-wrap mt-3" style={{ gap: 8 }}>
           <TouchableOpacity onPress={openWind} className="flex-row items-center border border-primary rounded-lg px-3 py-2">
-            <Ionicons name="flag-outline" size={15} color="#189AB4" />
+            <Ionicons name="flag-outline" size={15} color="#2457F5" />
             <Text className="text-primary text-xs font-semibold ml-1">Wind route</Text>
           </TouchableOpacity>
           {BETTING_ENABLED && (
@@ -398,7 +398,7 @@ const LiveRace = () => {
               onPress={() => router.push({ pathname: "/race-betting", params: { raceId: String(raceId) } } as any)}
               className="flex-row items-center border border-primary rounded-lg px-3 py-2"
             >
-              <Ionicons name="cash-outline" size={15} color="#189AB4" />
+              <Ionicons name="cash-outline" size={15} color="#2457F5" />
               <Text className="text-primary text-xs font-semibold ml-1">
                 Betting{race.bettingOpen ? " (open)" : ""}
               </Text>
@@ -501,7 +501,7 @@ const LiveRace = () => {
                 {pos ? (
                   <View
                     style={{
-                      backgroundColor: pos === 1 ? "#F59E0B" : pos === 2 ? "#9CA3AF" : pos === 3 ? "#CD7F32" : "#189AB4",
+                      backgroundColor: pos === 1 ? "#F59E0B" : pos === 2 ? "#9CA3AF" : pos === 3 ? "#CD7F32" : "#2457F5",
                       minWidth: 26, height: 26, borderRadius: 13, paddingHorizontal: 4,
                       alignItems: "center", justifyContent: "center",
                     }}
@@ -578,7 +578,7 @@ const LiveRace = () => {
           </View>
           {windLoading || !wind ? (
             <View className="flex-1 items-center justify-center">
-              <ActivityIndicator size="large" color="#189AB4" />
+              <ActivityIndicator size="large" color="#2457F5" />
               <Text className="text-xs text-gray-500 mt-3">Sampling the forecast along the flight line…</Text>
             </View>
           ) : (

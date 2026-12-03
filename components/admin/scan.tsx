@@ -128,7 +128,7 @@ export function ScanField({
   disabled?: boolean;
 }) {
   const [value, setValue] = useState("");
-  const ref = useRef<TextInput>(null);
+  const ref = useRef<React.ElementRef<typeof TextInput>>(null);
   const reader = useReaderPoll(onRead);
 
   const submit = () => {
@@ -143,8 +143,8 @@ export function ScanField({
 
   return (
     <View>
-      <View className="flex-row items-center gap-2 rounded-xl border-2 border-cyan-600 bg-white px-3">
-        <Ionicons name="scan-outline" size={18} color="#0891b2" />
+      <View className="flex-row items-center gap-2 rounded-xl border-2 border-primary-600 bg-white px-3">
+        <Ionicons name="scan-outline" size={18} color="#2457F5" />
         <TextInput
           ref={ref}
           value={value}
@@ -163,7 +163,7 @@ export function ScanField({
         <Pressable
           onPress={submit}
           disabled={off}
-          className={`rounded-lg px-3 py-1.5 ${off ? "bg-slate-200" : "bg-cyan-600"}`}
+          className={`rounded-lg px-3 py-1.5 ${off ? "bg-slate-200" : "bg-primary-600"}`}
         >
           {pending ? (
             <ActivityIndicator size="small" color="#fff" />
@@ -194,7 +194,7 @@ export function ScanField({
               : "Start the network reader (same network as the reader only)"}
           </Text>
           <Text
-            className={`text-xs font-medium ${reader.listening ? "text-rose-600" : "text-cyan-700"}`}
+            className={`text-xs font-medium ${reader.listening ? "text-rose-600" : "text-primary-700"}`}
           >
             {reader.listening ? "Stop" : "Start"}
           </Text>
@@ -223,7 +223,7 @@ const PILL_TONES: Record<PillTone, { bg: string; text: string }> = {
   rose: { bg: "bg-rose-100", text: "text-rose-700" },
   blue: { bg: "bg-blue-100", text: "text-blue-700" },
   purple: { bg: "bg-purple-100", text: "text-purple-700" },
-  cyan: { bg: "bg-cyan-100", text: "text-cyan-700" },
+  cyan: { bg: "bg-primary-100", text: "text-primary-700" },
 };
 
 /** The small grey heading used between blocks inside a card or sheet. */

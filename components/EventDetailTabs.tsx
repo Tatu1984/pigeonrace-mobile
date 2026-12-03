@@ -33,7 +33,7 @@ import { MAPS_AVAILABLE, MapUnavailable } from "@/components/MapUnavailable";
  * route the portal's tab does, so a tab nobody opens costs nothing.
  */
 
-const PRIMARY = "#189AB4";
+const PRIMARY = "#2457F5";
 
 function Loading() {
   return <ActivityIndicator style={{ marginTop: 32 }} color={PRIMARY} />;
@@ -142,7 +142,7 @@ function BirdRows({ birds }: { birds: any[] }) {
       </View>
       {birds.map((b, i) => (
         <View key={b?.id ?? i} className="flex-row px-2 py-2 border-b border-gray-100">
-          <View className="flex-1"><BirdPress band={bandOf(b)}><Text className="text-xs font-mono text-cyan-700">{bandOf(b) || "-"}</Text></BirdPress></View>
+          <View className="flex-1"><BirdPress band={bandOf(b)}><Text className="text-xs font-mono text-primary-700">{bandOf(b) || "-"}</Text></BirdPress></View>
           <Text className="text-xs flex-1">{b?.birdName || "-"}</Text>
           <Text className="text-xs w-14">{b?.color || "-"}</Text>
           <Text className="text-xs w-12">{sexText(b?.sex)}</Text>
@@ -297,7 +297,7 @@ export function BreedersTab({ eventId }: { eventId: string }) {
                 );
               })}
             </View>
-          ) : null
+          ) : undefined
         }
       />
 
@@ -432,7 +432,7 @@ export function BirdsTab({ eventId }: { eventId: string }) {
           return (
             <TouchableOpacity onPress={() => setPicked(item)} className="py-3 border-b border-gray-100 flex-row items-center">
               <View className="flex-1">
-                <Text className={`text-sm text-cyan-700 ${mine ? "font-bold" : "font-medium"}`}>
+                <Text className={`text-sm text-primary-700 ${mine ? "font-bold" : "font-medium"}`}>
                   {item?.bird?.birdName || "-"}
                 </Text>
                 <BirdPress band={bandOf(item?.bird)}><Text className="text-xs text-gray-500 font-mono">{bandOf(item?.bird) || "No band"}</Text></BirdPress>
@@ -642,7 +642,7 @@ function AveragesList({ eventId }: { eventId: string }) {
 
 // ── Stations ────────────────────────────────────────────────────────────────
 
-const TYPE_COLORS = ["#2563eb", "#dc2626", "#059669", "#d97706", "#7c3aed", "#db2777", "#0891b2", "#65a30d"];
+const TYPE_COLORS = ["#2563eb", "#dc2626", "#059669", "#d97706", "#7c3aed", "#db2777", "#2457F5", "#65a30d"];
 
 /** The organiser's colour for a race type when there is one, else a stable pick. */
 function typeColor(raceTypeId: number, color?: string | null): string {
@@ -815,7 +815,7 @@ export function StationsTab({ eventId, event }: { eventId: string; event: any })
           <TouchableOpacity
             key={s.id}
             onPress={() => setSelectedId((cur) => (cur === s.id ? null : s.id))}
-            className={`px-3 py-3 border-b border-gray-100 ${selectedId === s.id ? "bg-cyan-50" : ""}`}
+            className={`px-3 py-3 border-b border-gray-100 ${selectedId === s.id ? "bg-primary-50" : ""}`}
           >
             <View className="flex-row items-center flex-wrap" style={{ gap: 6 }}>
               <Text className="font-medium text-gray-900">{s.name}</Text>
@@ -1010,7 +1010,7 @@ export function HistoryTab({ eventId }: { eventId: string }) {
                   {r.location ?? "-"} · {r.distance ?? "-"} mi · {r.raceType?.name ?? "-"}
                 </Text>
               </View>
-              <Text className="text-xs text-cyan-700 font-semibold">Results</Text>
+              <Text className="text-xs text-primary-700 font-semibold">Results</Text>
             </TouchableOpacity>
           ))}
         </View>

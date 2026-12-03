@@ -176,7 +176,7 @@ export default function EventCalcutta() {
       <Header title="Calcutta Auction" />
       {loading ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : error && !config && groups.length === 0 ? (
         <Text className="text-center text-red-500 mt-10 px-6">{error}</Text>
@@ -201,7 +201,7 @@ export default function EventCalcutta() {
             </View>
           ) : !activeGroup ? (
             <View className="bg-white rounded-xl py-12 items-center">
-              <ActivityIndicator color="#189AB4" />
+              <ActivityIndicator color="#2457F5" />
               <Text className="text-gray-500 text-sm mt-3">Waiting for next group...</Text>
             </View>
           ) : (

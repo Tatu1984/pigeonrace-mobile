@@ -501,7 +501,7 @@ export default function EventBreeders() {
                             <Ionicons
                               name={on ? "checkbox" : "square-outline"}
                               size={22}
-                              color={on ? "#0891b2" : "#cbd5e1"}
+                              color={on ? "#2457F5" : "#cbd5e1"}
                               onPress={() => toggle(r.id)}
                               suppressHighlighting
                             />

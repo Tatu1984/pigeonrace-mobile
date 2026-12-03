@@ -234,7 +234,7 @@ const PaymentsList = () => {
             <Ionicons
               name={isSelected ? "checkbox" : "square-outline"}
               size={20}
-              color={isSelected ? "#189AB4" : "#999"}
+              color={isSelected ? "#2457F5" : "#999"}
             />
           ) : (
             <Text className="text-xs text-gray-400">{index + 1}</Text>
@@ -317,7 +317,7 @@ const PaymentsList = () => {
           <Ionicons
             name={allPendingSelected ? "checkbox" : "square-outline"}
             size={18}
-            color={allPendingSelected ? "#189AB4" : "#999"}
+            color={allPendingSelected ? "#2457F5" : "#999"}
           />
           <Text className="text-xs text-gray-600 ml-2">
             Select all pending ({pendingVisible.length})
@@ -327,7 +327,7 @@ const PaymentsList = () => {
 
       {loading ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : (
         <FlatList

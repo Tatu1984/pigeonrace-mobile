@@ -202,7 +202,7 @@ export function StationsMap({
             key={l.key}
             onPress={() => setLayer(l.key)}
             className={`px-3 py-1.5 ${i > 0 ? "border-t border-slate-200" : ""} ${
-              l.key === layer ? "bg-cyan-600" : "bg-white"
+              l.key === layer ? "bg-primary-600" : "bg-white"
             }`}
           >
             <Text

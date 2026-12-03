@@ -83,7 +83,7 @@ function Progress({ label, done, total }: { label: string; done: number; total: 
         <Text className="text-xs text-slate-400">{Math.round(pct)}%</Text>
       </View>
       <View className="mt-1 h-1.5 overflow-hidden rounded-full bg-slate-200">
-        <View className="h-1.5 rounded-full bg-cyan-600" style={{ width: `${pct}%` }} />
+        <View className="h-1.5 rounded-full bg-primary-600" style={{ width: `${pct}%` }} />
       </View>
     </View>
   );
@@ -539,7 +539,7 @@ export default function AdminCheckin() {
           )}
           {matching.length > limit ? (
             <Pressable onPress={() => setLimit(limit + 120)} className="mt-2">
-              <Text className="text-center text-xs font-medium text-cyan-700">
+              <Text className="text-center text-xs font-medium text-primary-700">
                 Showing {limit} of {matching.length} — show more, or search to narrow it down
               </Text>
             </Pressable>

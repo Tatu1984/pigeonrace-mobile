@@ -50,7 +50,7 @@ export default function EventStations() {
       <Header title="Release Stations" />
       {loading ? (
         <View className="flex-1 items-center justify-center">
-          <ActivityIndicator size="large" color="#189AB4" />
+          <ActivityIndicator size="large" color="#2457F5" />
         </View>
       ) : error ? (
         <Text className="text-center text-red-500 mt-10 px-6">{error}</Text>
@@ -92,7 +92,7 @@ export default function EventStations() {
                       onPress={() => Linking.openURL(s.mapUrl as string)}
                       className="flex-row items-center mr-4"
                     >
-                      <Ionicons name="map-outline" size={14} color="#189AB4" />
+                      <Ionicons name="map-outline" size={14} color="#2457F5" />
                       <Text className="text-xs font-semibold text-primary ml-1">Open in Maps</Text>
                     </TouchableOpacity>
                   ) : null}
@@ -106,7 +106,7 @@ export default function EventStations() {
                       }
                       className="flex-row items-center"
                     >
-                      <Ionicons name="flag-outline" size={14} color="#189AB4" />
+                      <Ionicons name="flag-outline" size={14} color="#2457F5" />
                       <Text className="text-xs font-semibold text-primary ml-1" numberOfLines={1}>
                         Last race: {s.recentRaces[0].name}
                       </Text>

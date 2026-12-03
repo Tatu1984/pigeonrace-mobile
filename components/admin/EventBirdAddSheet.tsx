@@ -632,12 +632,12 @@ export function EventBirdAddSheet({
                         onPress={() => toggle(bird.id)}
                         className={`flex-row items-center gap-3 px-3 py-2.5 ${
                           index > 0 ? "border-t border-slate-100" : ""
-                        } ${on ? "bg-cyan-50" : "bg-white"}`}
+                        } ${on ? "bg-primary-50" : "bg-white"}`}
                       >
                         <Ionicons
                           name={on ? "checkbox" : "square-outline"}
                           size={18}
-                          color={on ? "#0891b2" : "#cbd5e1"}
+                          color={on ? "#2457F5" : "#cbd5e1"}
                         />
                         <View className="min-w-0 flex-1">
                           <Text className="text-sm font-medium text-slate-900" numberOfLines={1}>

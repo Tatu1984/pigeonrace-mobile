@@ -58,9 +58,9 @@ export default function BreederExportButton({ kind, eventId, raceId, label }: Pr
         className="flex-row items-center border border-primary rounded-lg px-3 py-2 bg-white"
       >
         {busy ? (
-          <ActivityIndicator size="small" color="#189AB4" />
+          <ActivityIndicator size="small" color="#2457F5" />
         ) : (
-          <Ionicons name="download-outline" size={16} color="#189AB4" />
+          <Ionicons name="download-outline" size={16} color="#2457F5" />
         )}
         <Text className="text-primary text-xs font-semibold ml-1">{label ?? "Export"}</Text>
       </TouchableOpacity>
@@ -78,7 +78,7 @@ export default function BreederExportButton({ kind, eventId, raceId, label }: Pr
                 onPress={() => run(f.format)}
                 className="py-3 border-b border-gray-100 flex-row items-center"
               >
-                <Ionicons name="document-outline" size={18} color="#189AB4" />
+                <Ionicons name="document-outline" size={18} color="#2457F5" />
                 <Text className="ml-3 text-base text-gray-800">{f.label}</Text>
               </TouchableOpacity>
             ))}

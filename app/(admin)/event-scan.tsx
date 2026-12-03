@@ -561,7 +561,7 @@ export default function EventScan() {
             {avgConfig ? ` · average ${avgConfig.name}` : ""}
           </Text>
           <Pressable onPress={() => setOptions(true)} hitSlop={8}>
-            <Text className="text-xs font-medium text-cyan-700">Change</Text>
+            <Text className="text-xs font-medium text-primary-700">Change</Text>
           </Pressable>
         </View>
       ) : null}
@@ -642,7 +642,7 @@ export default function EventScan() {
                 {mode === "race" && s.status === "foreign" ? (
                   <View style={{ gap: 4 }}>
                     <Pressable onPress={() => addForeign(s)} hitSlop={4}>
-                      <Text className="text-xs font-medium text-cyan-700">Add bird</Text>
+                      <Text className="text-xs font-medium text-primary-700">Add bird</Text>
                     </Pressable>
                     <Pressable onPress={() => removeForeign(s)} hitSlop={4}>
                       <Text className="text-xs font-medium text-rose-600">Remove</Text>

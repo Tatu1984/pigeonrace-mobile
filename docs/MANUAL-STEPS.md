@@ -1,8 +1,8 @@
 # Mobile ERP parity — what still has to be done by hand
 
 **Written:** 13 Oct 2026
-**Mobile branch:** `mobile-erp-parity` (repo `infps/pigeonrace-mobile`)
-**Portal branch:** `feat/big-tasks` (repo `infps/pigeon_pulse`)
+**Mobile branch:** `mobile-erp-parity` (repo `Tatu1984/pigeonrace-mobile`)
+**Portal branch:** `feat/big-tasks` (repo `Tatu1984/pigeonrace-web`)
 
 The mobile app now has a screen for every section of the portal, gated by the
 same server-side permissions. It type-checks, passes `expo-doctor` 21/21 and

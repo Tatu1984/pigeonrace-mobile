@@ -291,14 +291,14 @@ const Races = () => {
           onPress={() => router.push("/race-calendar" as any)}
           className="mr-2 flex-row items-center gap-1 rounded-lg border border-gray-200 px-3 py-2"
         >
-          <Ionicons name="calendar-outline" size={14} color="#189AB4" />
+          <Ionicons name="calendar-outline" size={14} color="#2457F5" />
           <Text className="text-xs font-medium text-primary">Calendar</Text>
         </Pressable>
         <Pressable
           onPress={() => router.push("/result" as any)}
           className="flex-row items-center gap-1 rounded-lg border border-gray-200 px-3 py-2"
         >
-          <Ionicons name="trophy-outline" size={14} color="#189AB4" />
+          <Ionicons name="trophy-outline" size={14} color="#2457F5" />
           <Text className="text-xs font-medium text-primary">Results</Text>
         </Pressable>
       </View>
@@ -590,7 +590,7 @@ const Races = () => {
                       ? "View result"
                       : "View race"}
                   </Text>
-                  <Ionicons name="chevron-forward" size={14} color="#189AB4" />
+                  <Ionicons name="chevron-forward" size={14} color="#2457F5" />
                 </View>
               </Pressable>
             );

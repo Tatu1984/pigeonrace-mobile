@@ -21,7 +21,7 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
 
   return (
     <View className="flex-1 items-center justify-center bg-white px-8">
-      <Ionicons name="alert-circle-outline" size={56} color="#189AB4" />
+      <Ionicons name="alert-circle-outline" size={56} color="#2457F5" />
       <Text className="mt-4 text-center text-lg font-bold text-gray-900">
         Something went wrong
       </Text>
