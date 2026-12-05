@@ -1,6 +1,7 @@
 import { brand } from "@/brand";
 import { useDisplaySettings } from "@/components/admin/displaySettings";
 import { useAuth } from "@/context";
+import { useDeleteAccount } from "@/hooks/useDeleteAccount";
 import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import React from "react";
@@ -71,6 +72,7 @@ export default function Settings() {
   const { user, signOut } = useAuth();
   const router = useRouter();
   const { velocityUnit, sexTerminology, update } = useDisplaySettings();
+  const { confirmDelete, deleting } = useDeleteAccount();
 
   const go = (link: string) => router.push(link as any);
 
@@ -161,6 +163,23 @@ export default function Settings() {
               <Ionicons name="log-out-outline" size={18} color="#ef4444" />
             </View>
             <Text style={[s.menuLabel, { color: "#ef4444" }]}>Log Out</Text>
+          </View>
+        </TouchableOpacity>
+
+        {/* Delete account — App Store 5.1.1(v) wants it reachable in the app. */}
+        <TouchableOpacity
+          style={[s.section, s.actionRow, { marginTop: 12 }]}
+          onPress={confirmDelete}
+          disabled={deleting}
+          activeOpacity={0.6}
+        >
+          <View style={s.menuLeft}>
+            <View style={[s.iconBox, { backgroundColor: "#fef2f2" }]}>
+              <Ionicons name="trash-outline" size={18} color="#b91c1c" />
+            </View>
+            <Text style={[s.menuLabel, { color: "#b91c1c" }]}>
+              {deleting ? "Deleting account…" : "Delete Account"}
+            </Text>
           </View>
         </TouchableOpacity>
 

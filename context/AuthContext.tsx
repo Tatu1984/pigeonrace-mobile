@@ -56,6 +56,8 @@ interface AuthContextType {
   signIn: (username: string, password: string) => Promise<void>;
   checkSession: () => Promise<boolean>;
   signOut: () => Promise<void>;
+  /** Permanently delete the signed-in account on the server, then sign out locally. */
+  deleteAccount: () => Promise<void>;
 updateProfile: (userData: any) => Promise<boolean>;
   /** Re-read the profile without raising the app-wide loading flag. */
   refreshUser: () => Promise<User | null>;
@@ -303,6 +305,20 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       throw error;
     }
   }, []);
+  // App Store 5.1.1(v): deletion has to start inside the app. The server
+  // removes the sessions, credentials and push tokens itself, so once it says
+  // yes all that is left here is forgetting the account locally. A failure is
+  // thrown back to the screen so it can say so instead of signing out.
+  const deleteAccount = useCallback(async () => {
+    await api.delete("/user/account");
+    await clearListCache();
+    await SecureStorageService.clearAll();
+    delete (api as any).defaults.headers.common["Authorization"];
+    verified.current = null;
+    setUser(null);
+    setToken(null);
+    router.replace("/login");
+  }, []);
   const updateProfile = useCallback(async (userData: any) => {
     setIsLoading(true);
     setError(null);
@@ -359,6 +375,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     signUp,
     signIn,
     signOut,
+    deleteAccount,
     updateProfile,
     refreshUser,
     initializeAuth,

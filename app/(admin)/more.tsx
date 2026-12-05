@@ -5,6 +5,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useAuth } from "@/context/AuthContext";
 import { usePermissions } from "@/context/PermissionContext";
 import { useResponsive } from "@/hooks/useResponsive";
+import { useDeleteAccount } from "@/hooks/useDeleteAccount";
 import { Screen } from "@/components/admin/ui";
 
 /**
@@ -122,6 +123,7 @@ export default function AdminMore() {
   const { canAny, role, permissions } = usePermissions();
   const { isWide, isMedium } = useResponsive();
   const router = useRouter();
+  const { confirmDelete, deleting } = useDeleteAccount();
 
   const visible = ITEMS.filter(
     (item) =>
@@ -183,6 +185,18 @@ export default function AdminMore() {
       >
         <Ionicons name="log-out-outline" size={16} color="#e11d48" />
         <Text className="text-sm font-medium text-rose-600">Sign out</Text>
+      </Pressable>
+
+      {/* App Store 5.1.1(v): deletion must be reachable inside the app. */}
+      <Pressable
+        onPress={confirmDelete}
+        disabled={deleting}
+        className="mt-3 flex-row items-center justify-center gap-2 py-3"
+      >
+        <Ionicons name="trash-outline" size={16} color="#b91c1c" />
+        <Text className="text-sm font-medium text-rose-700">
+          {deleting ? "Deleting account…" : "Delete account"}
+        </Text>
       </Pressable>
     </Screen>
   );
